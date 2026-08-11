@@ -1,0 +1,362 @@
+/* ===========================
+   General Page Styling
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef2f7;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* ===========================
+   Header
+=========================== */
+
+header {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 20px;
+}
+
+/* ===========================
+   Navigation
+=========================== */
+
+nav {
+    background-color: #0056b3;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+
+nav ul li a:hover {
+     background-color: rgba(255,255,255,0.2);
+    color: white;
+}
+nav ul li a.active {
+    background-color: white;
+    color: #0056b3;
+    border-radius: 30px;
+    padding: 10px 20px;
+}
+
+/* ===========================
+   Main Content
+=========================== */
+
+main {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* ===========================
+   Sections
+=========================== */
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 18px;
+    text-align: justify;
+}
+
+/* ===========================
+   Profile Image
+=========================== */
+
+img {
+    display: block;
+    margin: 20px auto;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #003366;
+}
+
+/* ===========================
+   Button
+=========================== */
+
+button {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 17px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Center the button */
+section:last-child {
+    text-align: center;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* ===========================
+   Responsive Design
+=========================== */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    img {
+        width: 180px;
+        height: 180px;
+    }
+
+    section p {
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+/* ===========================
+   About Page Styling
+=========================== */
+
+/* Center all section headings */
+section h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+/* Paragraph styling */
+section p {
+    text-align: justify;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Add space between sections */
+section {
+    margin-bottom: 30px;
+}
+
+/* Highlight bold text */
+strong {
+    color: #003366;
+}
+
+/* Smooth hover effect for sections */
+section:hover {
+    transform: translateY(-3px);
+    transition: 0.3s;
+}
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Certificate Images */
+
+.certificate-img {
+    width: 80%;
+    max-width: 600px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    border: 3px solid #0056b3;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.certificate-img:hover {
+    transform: scale(1.03);
+}
+/* ===========================
+   Contact Page
+=========================== */
+
+form{
+    width:80%;
+    max-width:700px;
+    margin:auto;
+}
+
+label{
+    font-size:18px;
+    font-weight:bold;
+    color:#003366;
+}
+
+input,
+textarea{
+
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    margin-bottom:18px;
+
+    border:2px solid #0056b3;
+    border-radius:8px;
+
+    font-size:16px;
+
+    box-sizing:border-box;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+input:focus,
+textarea:focus{
+
+    border-color:#003366;
+
+    box-shadow:0 0 10px rgba(0,86,179,0.3);
+
+}
+
+textarea{
+
+    resize:vertical;
+
+}
+
+button{
+
+    background:#0056b3;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 30px;
+
+    border-radius:8px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+button:hover{
+
+    background:#003366;
+
+    transform:scale(1.05);
+
+}
+
+.contact-info{
+
+    text-align:center;
+
+    font-size:18px;
+
+    line-height:2;
+
+}
+
+.contact-info a{
+
+    color:#0056b3;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+}
+
+.contact-info a:hover{
+
+    color:#003366;
+
+    text-decoration:underline;
+
+}
+.linkedin-link {
+    color: #0056b3;
+    text-decoration: none;
+    font-weight: bold;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+.linkedin-link:hover {
+    color: #003366;
+    text-decoration: underline;
+}
